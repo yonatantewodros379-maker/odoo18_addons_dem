@@ -1,0 +1,3 @@
+﻿id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_csv_bank_sync_wizard,csv.bank.sync.wizard,model_csv_bank_sync_wizard,base.group_user,1,1,1,1
+access_csv_bank_sync_line,csv.bank.sync.line,model_csv_bank_sync_line,base.group_user,1,1,1,1
