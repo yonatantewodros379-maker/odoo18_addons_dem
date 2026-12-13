@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_coffee_shipment_user,coffee.shipment.user,model_coffee_shipment,base.group_user,1,1,1,1
+access_purchase_order_coffee_clerk,purchase.order.coffee.clerk,purchase.model_purchase_order,coffee_erp.group_coffee_shipment_access,1,1,0,0
+access_purchase_order_line_coffee_clerk,purchase.order.line.coffee.clerk,purchase.model_purchase_order_line,coffee_erp.group_coffee_shipment_access,1,1,0,0
+access_account_move_coffee_user,account.move.coffee.user,account.model_account_move,base.group_user,1,0,0,0
